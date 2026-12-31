@@ -1,5 +1,6 @@
 package org.example;
 
+import javafx2.GeometryCanvasApp;
 import javafx.application.Application;
 import javafx.geometry.Insets;
 import javafx.scene.Scene;
@@ -30,6 +31,10 @@ public class MainApp extends Application {
         task5.setOnAction(e -> openStage(new TextFlagApp(), "Текстовый флаг", true));
 
         root.getChildren().addAll(task1, task2, task3, task4, task5);
+
+        Button fx2 = new Button("JavaFX 2 — Геометрические фигуры");
+        fx2.setOnAction(e -> openStage(new GeometryCanvasApp(), "Геометрические фигуры", false));
+        root.getChildren().add(fx2);
 
         primaryStage.setTitle("JavaFX — Лабораторная работа");
         primaryStage.setScene(new Scene(root, 360, 260));
